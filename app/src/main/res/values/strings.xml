@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UsmanBot - Binary Signals</string>
+    <string name="dashboard">Tableau de Bord</string>
+    <string name="signals">Signaux</string>
+    <string name="settings">Paramètres</string>
+    <string name="bot_status">Statut du Bot</string>
+    <string name="online">En ligne</string>
+    <string name="offline">Hors ligne</string>
+    <string name="statistics">Statistiques</string>
+    <string name="real_time_signals">Signaux en Temps Réel</string>
+    <string name="start_bot">Démarrer le Bot</string>
+    <string name="stop_bot">Arrêter le Bot</string>
+</resources>
